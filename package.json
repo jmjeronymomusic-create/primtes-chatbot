@@ -1,0 +1,17 @@
+{
+  "name": "primates-chatbot-pro",
+  "version": "1.0.0",
+  "description": "Chatbot oficial de Primates Agency via Meta Cloud API",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "groq-sdk": "^0.9.1",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2"
+  }
+}
